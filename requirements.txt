@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+sentry-sdk
+numpy
+soundfile
+librosa
+matplotlib
+torch
+torchaudio
+transformers
+silero-vad
+demucs
+denoiser
+imageio-ffmpeg
