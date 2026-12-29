@@ -103,8 +103,8 @@
     return `${m}:${s}`;
   }
 
-\  //  FILE UPLOAD
-\  const dropzone = document.getElementById('upload-dropzone');
+  //  FILE UPLOAD
+  const dropzone = document.getElementById('upload-dropzone');
   const fileInput = document.getElementById('audio-file-input');
   const MAX_MB = 25;
 
